@@ -42,7 +42,6 @@ The **core components** of the system include:
 - **MongoDB** – Storing user queries, responses, and voice interactions  
 - **DigitalOcean & Cloudinary** – Hosting, storage, and deployment  
 
----
 <!--
 ## Access Imole:
 Web App: https://walrus-app-d2ols.ondigitalocean.app/<br>
