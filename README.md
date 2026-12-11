@@ -1,10 +1,10 @@
 # Revolutionising Legal Literacy Through Generative AI
 
-```
+<!--
 ## **University of Wolverhampton**  
 **Author:** Temitope Adeyelu  
 **Date:** February 2025  
-```
+-->
 ---
 
 ## **Abstract**  
