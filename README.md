@@ -43,7 +43,8 @@ The **core components** of the system include:
 - **DigitalOcean & Cloudinary** – Hosting, storage, and deployment  
 
 ---
-
+<!--
 ## Access Imole:
 Web App: https://walrus-app-d2ols.ondigitalocean.app/<br>
 Streamlit: https://imoleailegaladvisor.streamlit.app/
+-->
