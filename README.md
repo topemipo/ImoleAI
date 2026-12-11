@@ -4,9 +4,8 @@
 ## **University of Wolverhampton**  
 **Author:** Temitope Adeyelu  
 **Date:** February 2025  
--->
 ---
-
+-->
 ## **Abstract**  
 Understanding and navigating the legal system is essential for fairness and justice, yet for many, legal knowledge remains out of reach due to its complexity. This project explores how **Retrieval-Augmented Generation (RAG)** systems can make legal knowledge more accessible. By using **AI-powered chatbots** to simplify legal texts and provide relevant case precedents, this study examines how individuals without legal training can better understand their rights and responsibilities.  
 
