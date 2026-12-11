@@ -1,9 +1,10 @@
-# Revolutionizing Legal Literacy Through Generative AI
+# Revolutionising Legal Literacy Through Generative AI
 
+```
 ## **University of Wolverhampton**  
 **Author:** Temitope Adeyelu  
 **Date:** February 2025  
-
+```
 ---
 
 ## **Abstract**  
@@ -46,5 +47,4 @@ The **core components** of the system include:
 
 ## Access Imole:
 Web App: https://walrus-app-d2ols.ondigitalocean.app/
-
 Streamlit: https://imoleailegaladvisor.streamlit.app/
